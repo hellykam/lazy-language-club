@@ -1,0 +1,82 @@
+[
+  {
+    "code": "fr",
+    "name": "French",
+    "img": "https://framerusercontent.com/images/IoHhiJqVu66LdiaghjF2Wjk4nO8.png"
+  },
+  {
+    "code": "tr",
+    "name": "Turkish",
+    "img": "https://framerusercontent.com/images/O2ioRD65osRo0HlXa5qNarwhOiI.png"
+  },
+  {
+    "code": "ka",
+    "name": "Georgian",
+    "img": "https://framerusercontent.com/images/53DGSptdBXSOd24AOa3bzfhQ6M.png"
+  },
+  {
+    "code": "tt",
+    "name": "Tatar",
+    "img": "https://framerusercontent.com/images/lLxXEM7do3pGgjxlwcLWabl9o.png"
+  },
+  {
+    "code": "ko",
+    "name": "Korean",
+    "img": "https://framerusercontent.com/images/FLPXvLPtljHF6VAeBZfkM1n44U.png"
+  },
+  {
+    "code": "nl",
+    "name": "Dutch",
+    "img": "https://framerusercontent.com/images/lpaT9l1y4AqSaZoS67I7jDdt4.png"
+  },
+  {
+    "code": "ro",
+    "name": "Romanian",
+    "img": "https://framerusercontent.com/images/MPDdc4jQ9vnxu3YLLRdtVYbrZxM.webp"
+  },
+  {
+    "code": "sr",
+    "name": "Serbian",
+    "img": "https://framerusercontent.com/images/JGdlxaGoIxo0L99AM0Dd1SfclKk.png"
+  },
+  {
+    "code": "fa",
+    "name": "Persian",
+    "img": "https://framerusercontent.com/images/lghVXMWtTZ0iTtci3t15v0AqPzY.png"
+  },
+  {
+    "code": "de",
+    "name": "German",
+    "img": "https://framerusercontent.com/images/oI7p0nOhU1F7NVQiCqQLQmh8L8.png"
+  },
+  {
+    "code": "en",
+    "name": "English",
+    "img": "https://framerusercontent.com/images/OOkqNHnlrdNdHmzEXRMShlSPPM.png"
+  },
+  {
+    "code": "uk",
+    "name": "Ukrainian",
+    "img": "https://framerusercontent.com/images/lU60zdFm2jHbBxWmPrkgtJiWVY.png"
+  },
+  {
+    "code": "es",
+    "name": "Spanish",
+    "img": "https://framerusercontent.com/images/GVGRzfUmx87S3KZjL1ahOFQi72g.png"
+  },
+  {
+    "code": "it",
+    "name": "Italian",
+    "img": "https://framerusercontent.com/images/U7uFOvHlcOceFTw28bhVYFi8KT4.png"
+  },
+  {
+    "code": "ru",
+    "name": "Russian",
+    "img": "https://framerusercontent.com/images/rye5XWF45DlEWEVOtAwLkLUH2Ig.png"
+  },
+  {
+    "code": "ja",
+    "name": "Japanese",
+    "img": "https://framerusercontent.com/images/TXXlNf80WrTyMeEyu0bh6ddz2o.png"
+  }
+]

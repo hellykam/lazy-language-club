@@ -1,0 +1,35 @@
+# fly.toml app configuration file generated for lazy-language-club on 2025-10-09T10:08:36+02:00
+#
+# See https://fly.io/docs/reference/configuration/ for information about how to use this file.
+#
+
+app = 'lazy-language-club'
+primary_region = 'cdg'
+
+[build]
+  dockerfile = 'backend/Dockerfile'
+
+[deploy]
+  # One-line: wait for DB, then run migrations (static baked into image)
+  release_command = "sh -lc 'for i in $(seq 1 60); do python -c \"import os,psycopg2; url=os.environ.get(\\\"DATABASE_URL\\\"); assert url, \\\"no DATABASE_URL\\\"; psycopg2.connect(url).close()\" && break || (echo DB not ready; sleep 2); done; python manage.py migrate --noinput'"
+
+[env]
+  DJANGO_SETTINGS_MODULE = 'llc_backend.prod'
+  PYTHONUNBUFFERED = '1'
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = 'stop'
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [http_service.concurrency]
+    type = 'connections'
+    hard_limit = 200
+    soft_limit = 100
+
+[[vm]]
+  memory = '1gb'
+  cpu_kind = 'shared'
+  cpus = 1

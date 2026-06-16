@@ -1,0 +1,52 @@
+# Render.com Blueprint for Lazy Language Club
+# One web service (Django serving the built React SPA + API) + a PostgreSQL DB.
+# Docs: https://render.com/docs/blueprint-spec
+#
+# After deploy the app is available at: https://lazy-language-club.onrender.com
+# (If that name is taken globally, Render adds a random suffix — rename the
+#  service or update ALLOWED_HOSTS / CSRF_TRUSTED_ORIGINS to match the real URL.)
+
+databases:
+  - name: lazy-language-club-db
+    databaseName: llc_db
+    user: llc_user
+    plan: free
+    region: frankfurt
+
+services:
+  - type: web
+    name: lazy-language-club
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    # Run migrations (creates tables + seeds the 18 languages) then start gunicorn.
+    # Render injects $PORT and the service must listen on it.
+    dockerCommand: sh -c "python manage.py migrate --noinput && gunicorn llc_backend.wsgi:application --bind 0.0.0.0:$PORT --workers 3"
+    healthCheckPath: /api/languages/
+    autoDeploy: true
+    envVars:
+      - key: DJANGO_SETTINGS_MODULE
+        value: llc_backend.prod
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      # Auto-generated strong secret, stored by Render.
+      - key: SECRET_KEY
+        generateValue: true
+      # Wired automatically from the database below.
+      - key: DATABASE_URL
+        fromDatabase:
+          name: lazy-language-club-db
+          property: connectionString
+      - key: ALLOWED_HOSTS
+        value: lazy-language-club.onrender.com,localhost,127.0.0.1
+      - key: CSRF_TRUSTED_ORIGINS
+        value: https://lazy-language-club.onrender.com
+      # Render terminates TLS and redirects http->https at the edge, so the
+      # app-level redirect is disabled to avoid health-check redirect loops.
+      - key: SECURE_SSL_REDIRECT
+        value: "false"
+      # Allow visitors to register accounts from the app UI.
+      - key: ALLOW_OPEN_REGISTRATION
+        value: "true"

@@ -1,0 +1,30 @@
+# Fly.io config for the frontend SPA
+
+app = "lazy-language-club-frontend"
+primary_region = "cdg"
+
+[build]
+  context = "frontend"
+  dockerfile = "Dockerfile"
+  [build.args]
+    # Ajusta a tu backend desplegado
+    VITE_API_BASE = "https://lazy-language-club.fly.dev/api"
+    # Opcional: URL a una página GPT si la usas en la UI
+    VITE_GPT_URL = "https://chat.openai.com/"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [http_service.concurrency]
+    type = "requests"
+    hard_limit = 200
+    soft_limit = 100
+
+[[vm]]
+  memory = "256mb"
+  cpu_kind = "shared"
+  cpus = 1

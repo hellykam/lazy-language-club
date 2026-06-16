@@ -1,0 +1,3002 @@
+[
+{
+  "model": "notebooks.entry",
+  "pk": 2,
+  "fields": {
+    "text": "coffee",
+    "emojis": "☕️"
+  }
+},
+{
+  "model": "notebooks.entry",
+  "pk": 3,
+  "fields": {
+    "text": "water",
+    "emojis": ""
+  }
+},
+{
+  "model": "notebooks.entry",
+  "pk": 4,
+  "fields": {
+    "text": "apple",
+    "emojis": "🍎"
+  }
+},
+{
+  "model": "notebooks.entry",
+  "pk": 5,
+  "fields": {
+    "text": "breakfast",
+    "emojis": "🍳"
+  }
+},
+{
+  "model": "notebooks.entry",
+  "pk": 6,
+  "fields": {
+    "text": "friend",
+    "emojis": "👥"
+  }
+},
+{
+  "model": "notebooks.entry",
+  "pk": 7,
+  "fields": {
+    "text": "person",
+    "emojis": ""
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 1,
+  "fields": {
+    "code": "es",
+    "name": "ES"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 2,
+  "fields": {
+    "code": "pt-br",
+    "name": "PT-BR"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 3,
+  "fields": {
+    "code": "it",
+    "name": "IT"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 4,
+  "fields": {
+    "code": "fr",
+    "name": "FR"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 5,
+  "fields": {
+    "code": "ro",
+    "name": "RO"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 6,
+  "fields": {
+    "code": "de",
+    "name": "DE"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 7,
+  "fields": {
+    "code": "nl",
+    "name": "NL"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 8,
+  "fields": {
+    "code": "ru",
+    "name": "RU"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 9,
+  "fields": {
+    "code": "uk",
+    "name": "UK"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 10,
+  "fields": {
+    "code": "sr",
+    "name": "SR"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 11,
+  "fields": {
+    "code": "tr",
+    "name": "TR"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 12,
+  "fields": {
+    "code": "tt",
+    "name": "TT"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 13,
+  "fields": {
+    "code": "ko",
+    "name": "KO"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 14,
+  "fields": {
+    "code": "ja",
+    "name": "JA"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 15,
+  "fields": {
+    "code": "ka",
+    "name": "KA"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 16,
+  "fields": {
+    "code": "fa",
+    "name": "FA"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 17,
+  "fields": {
+    "code": "el",
+    "name": "EL"
+  }
+},
+{
+  "model": "notebooks.language",
+  "pk": 18,
+  "fields": {
+    "code": "eo",
+    "name": "EO"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 1,
+  "fields": {
+    "entry": 2,
+    "language": 1,
+    "text": "café",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/kaˈfe/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/33f93cd2-3b6d-4c16-bc50-dd036c9e90f7.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/kaˈfe/",
+      "text": "café",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "es"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.841Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 2,
+  "fields": {
+    "entry": 2,
+    "language": 2,
+    "text": "café",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/kaˈfɛ/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/eedd4c43-3849-4dfd-ab80-5679c2029f71.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/kaˈfɛ/",
+      "text": "café",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "pt-br"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.850Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 3,
+  "fields": {
+    "entry": 2,
+    "language": 3,
+    "text": "caffè",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/kafˈfɛ/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/d7543d44-4103-4460-843e-372ca14dcee3.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/kafˈfɛ/",
+      "text": "caffè",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "it"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.858Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 4,
+  "fields": {
+    "entry": 2,
+    "language": 4,
+    "text": "café",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/kafe/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/8e091373-c2ec-4d93-bbeb-719acef0493e.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/kafe/",
+      "text": "café",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "fr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.866Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 5,
+  "fields": {
+    "entry": 2,
+    "language": 5,
+    "text": "cafea",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/kaˈfea/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/aa2b495a-c19c-4d35-a491-45d55633cbd3.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/kaˈfea/",
+      "text": "cafea",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "ro"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.873Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 6,
+  "fields": {
+    "entry": 2,
+    "language": 6,
+    "text": "Kaffee",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/ˈkafeː/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/0b6a94d1-40f9-4e78-965e-c9b024def1b9.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈkafeː/",
+      "text": "Kaffee",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "de"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.880Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 7,
+  "fields": {
+    "entry": 2,
+    "language": 7,
+    "text": "koffie",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/ˈkɔ.fi/",
+    "gender": "common",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/65d88518-3e7b-410e-a915-37f5c665940c.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈkɔ.fi/",
+      "text": "koffie",
+      "gender": "common",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "nl"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.887Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 8,
+  "fields": {
+    "entry": 2,
+    "language": 8,
+    "text": "кофе",
+    "romanization": "kofe",
+    "cyrillic": "кофе",
+    "ipa": "/ˈkofʲɪ/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/8454307a-40ca-42fe-a2fc-4d66fa146275.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈkofʲɪ/",
+      "text": "кофе",
+      "gender": "m",
+      "cyrillic": "кофе",
+      "romanization": "kofe",
+      "language_code": "ru"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.895Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 9,
+  "fields": {
+    "entry": 2,
+    "language": 9,
+    "text": "кава",
+    "romanization": "kava",
+    "cyrillic": "кава",
+    "ipa": "/ˈkɑwɑ/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/2d497cb9-919f-406b-993d-4ee40ea25912.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈkɑwɑ/",
+      "text": "кава",
+      "gender": "f",
+      "cyrillic": "кава",
+      "romanization": "kava",
+      "language_code": "uk"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.902Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 10,
+  "fields": {
+    "entry": 2,
+    "language": 10,
+    "text": "кафа",
+    "romanization": "kafa",
+    "cyrillic": "кафа",
+    "ipa": "/ˈkafa/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/dbfa4729-c1ff-418c-8429-829da1924e8c.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈkafa/",
+      "text": "кафа",
+      "gender": "f",
+      "cyrillic": "кафа",
+      "romanization": "kafa",
+      "language_code": "sr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.910Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 11,
+  "fields": {
+    "entry": 2,
+    "language": 11,
+    "text": "kahve",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/kahˈve/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/455d1004-d162-48b8-994c-eafef8d9df9b.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/kahˈve/",
+      "text": "kahve",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "tr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.918Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 12,
+  "fields": {
+    "entry": 2,
+    "language": 12,
+    "text": "кофе",
+    "romanization": "kofe",
+    "cyrillic": "",
+    "ipa": "/ˈkofe/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈkofe/",
+      "text": "кофе",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "kofe",
+      "language_code": "tt"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-04T20:19:28.926Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 13,
+  "fields": {
+    "entry": 2,
+    "language": 13,
+    "text": "커피",
+    "romanization": "keopi",
+    "cyrillic": "",
+    "ipa": "/kʰʌ.pʰi/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/e8be8ef0-e514-4c99-b3ad-a45acabe3601.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/kʰʌ.pʰi/",
+      "text": "커피",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "keopi",
+      "language_code": "ko"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.933Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 14,
+  "fields": {
+    "entry": 2,
+    "language": 14,
+    "text": "コーヒー",
+    "romanization": "kōhī",
+    "cyrillic": "коохии",
+    "ipa": "/koː.çiː/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/329bb66d-0406-47d3-a299-ac6c04840681.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/koː.çiː/",
+      "text": "コーヒー",
+      "gender": "",
+      "cyrillic": "коохии",
+      "romanization": "kōhī",
+      "language_code": "ja"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.940Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 15,
+  "fields": {
+    "entry": 2,
+    "language": 15,
+    "text": "ყავა",
+    "romanization": "qʼava",
+    "cyrillic": "ყავა",
+    "ipa": "/qʼɑvɑ/",
+    "gender": "f",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/qʼɑvɑ/",
+      "text": "ყავა",
+      "gender": "f",
+      "cyrillic": "ყავა",
+      "romanization": "qʼava",
+      "language_code": "ka"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-04T20:19:28.948Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 16,
+  "fields": {
+    "entry": 2,
+    "language": 16,
+    "text": "قهوه",
+    "romanization": "qahveh",
+    "cyrillic": "",
+    "ipa": "/ɢæhve/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ɢæhve/",
+      "text": "قهوه",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "qahveh",
+      "language_code": "fa"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-04T20:19:28.956Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 17,
+  "fields": {
+    "entry": 2,
+    "language": 17,
+    "text": "καφές",
+    "romanization": "kafés",
+    "cyrillic": "",
+    "ipa": "/kaˈfes/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/a3258e42-5b74-4d10-9a2c-a50a82a93ca4.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/kaˈfes/",
+      "text": "καφές",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "kafés",
+      "language_code": "el"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-08-04T20:19:28.963Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 18,
+  "fields": {
+    "entry": 2,
+    "language": 18,
+    "text": "kafo",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/ˈka.fo/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈka.fo/",
+      "text": "kafo",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "eo"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-04T20:19:28.970Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 19,
+  "fields": {
+    "entry": 3,
+    "language": 1,
+    "text": "agua",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/ˈa.ɣwa/",
+    "gender": "f",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈa.ɣwa/",
+      "text": "agua",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "es"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.809Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 20,
+  "fields": {
+    "entry": 3,
+    "language": 2,
+    "text": "água",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/ˈa.ɡwɐ̃/",
+    "gender": "f",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈa.ɡwɐ̃/",
+      "text": "água",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "pt-br"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.823Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 21,
+  "fields": {
+    "entry": 3,
+    "language": 3,
+    "text": "acqua",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/ˈakkwa/",
+    "gender": "f",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈakkwa/",
+      "text": "acqua",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "it"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.828Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 22,
+  "fields": {
+    "entry": 3,
+    "language": 4,
+    "text": "eau",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/o/",
+    "gender": "f",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/o/",
+      "text": "eau",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "fr"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.833Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 23,
+  "fields": {
+    "entry": 3,
+    "language": 6,
+    "text": "Wasser",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/ˈvasɐ/",
+    "gender": "n",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈvasɐ/",
+      "text": "Wasser",
+      "gender": "n",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "de"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.839Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 24,
+  "fields": {
+    "entry": 3,
+    "language": 7,
+    "text": "water",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/ˈʋaːtər/",
+    "gender": "common",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈʋaːtər/",
+      "text": "water",
+      "gender": "common",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "nl"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.845Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 25,
+  "fields": {
+    "entry": 3,
+    "language": 5,
+    "text": "apă",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/əˈpə/",
+    "gender": "f",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/əˈpə/",
+      "text": "apă",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "ro"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.851Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 26,
+  "fields": {
+    "entry": 3,
+    "language": 8,
+    "text": "вода",
+    "romanization": "voda",
+    "cyrillic": "",
+    "ipa": "/vɐˈda/",
+    "gender": "f",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/vɐˈda/",
+      "text": "вода",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "voda",
+      "language_code": "ru"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.856Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 27,
+  "fields": {
+    "entry": 3,
+    "language": 9,
+    "text": "вода",
+    "romanization": "voda",
+    "cyrillic": "",
+    "ipa": "/ʋoˈdɑ/",
+    "gender": "f",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ʋoˈdɑ/",
+      "text": "вода",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "voda",
+      "language_code": "uk"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.861Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 28,
+  "fields": {
+    "entry": 3,
+    "language": 10,
+    "text": "вода",
+    "romanization": "voda",
+    "cyrillic": "",
+    "ipa": "/ʋɔ̌da/",
+    "gender": "f",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ʋɔ̌da/",
+      "text": "вода",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "voda",
+      "language_code": "sr"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.866Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 29,
+  "fields": {
+    "entry": 3,
+    "language": 11,
+    "text": "su",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/su/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/su/",
+      "text": "su",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "tr"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.871Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 30,
+  "fields": {
+    "entry": 3,
+    "language": 12,
+    "text": "су",
+    "romanization": "su",
+    "cyrillic": "",
+    "ipa": "/su/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/su/",
+      "text": "су",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "su",
+      "language_code": "tt"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.876Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 31,
+  "fields": {
+    "entry": 3,
+    "language": 17,
+    "text": "νερό",
+    "romanization": "neró",
+    "cyrillic": "",
+    "ipa": "/neˈro/",
+    "gender": "n",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/neˈro/",
+      "text": "νερό",
+      "gender": "n",
+      "cyrillic": "",
+      "romanization": "neró",
+      "language_code": "el"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.882Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 32,
+  "fields": {
+    "entry": 3,
+    "language": 16,
+    "text": "آب",
+    "romanization": "âb",
+    "cyrillic": "",
+    "ipa": "/ɒːb/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ɒːb/",
+      "text": "آب",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "âb",
+      "language_code": "fa"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.887Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 33,
+  "fields": {
+    "entry": 3,
+    "language": 18,
+    "text": "akvo",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/ˈak.vo/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈak.vo/",
+      "text": "akvo",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "eo"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.892Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 34,
+  "fields": {
+    "entry": 3,
+    "language": 13,
+    "text": "물",
+    "romanization": "mul",
+    "cyrillic": "мул",
+    "ipa": "/mul/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/mul/",
+      "text": "물",
+      "gender": "",
+      "cyrillic": "мул",
+      "romanization": "mul",
+      "language_code": "ko"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.897Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 35,
+  "fields": {
+    "entry": 3,
+    "language": 14,
+    "text": "みず",
+    "romanization": "mizu",
+    "cyrillic": "мидзу",
+    "ipa": "/mizu̥/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/mizu̥/",
+      "text": "みず",
+      "gender": "",
+      "cyrillic": "мидзу",
+      "romanization": "mizu",
+      "language_code": "ja"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.901Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 36,
+  "fields": {
+    "entry": 3,
+    "language": 15,
+    "text": "წყალი",
+    "romanization": "tskali",
+    "cyrillic": "ტსკალი",
+    "ipa": "/t͡skʼɑli/",
+    "gender": "f",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/t͡skʼɑli/",
+      "text": "წყალი",
+      "gender": "f",
+      "cyrillic": "ტსკალი",
+      "romanization": "tskali",
+      "language_code": "ka"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-08-25T15:40:16.907Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 37,
+  "fields": {
+    "entry": 4,
+    "language": 1,
+    "text": "manzana",
+    "romanization": "",
+    "cyrillic": "манзана",
+    "ipa": "/manˈθana/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/cbd94cad-f1c1-472c-9f76-49158f3c2cfb.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/manˈθana/",
+      "text": "manzana",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "es"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.798Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 38,
+  "fields": {
+    "entry": 4,
+    "language": 2,
+    "text": "maçã",
+    "romanization": "",
+    "cyrillic": "масэу",
+    "ipa": "/maˈsɐ̃/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/97e7ff9f-84e0-4786-a3c6-fcd170ccabc1.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/maˈsɐ̃/",
+      "text": "maçã",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "pt-br"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.804Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 39,
+  "fields": {
+    "entry": 4,
+    "language": 3,
+    "text": "mela",
+    "romanization": "",
+    "cyrillic": "мэла",
+    "ipa": "/ˈme.la/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/103e9bdc-236f-4d11-9f77-c6d051f747f7.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈme.la/",
+      "text": "mela",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "it"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.809Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 40,
+  "fields": {
+    "entry": 4,
+    "language": 4,
+    "text": "pomme",
+    "romanization": "",
+    "cyrillic": "пом",
+    "ipa": "/pɔm/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/759df7a7-b928-47a1-a0e7-a14cec0ea8f0.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/pɔm/",
+      "text": "pomme",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "fr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.814Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 41,
+  "fields": {
+    "entry": 4,
+    "language": 5,
+    "text": "măr",
+    "romanization": "",
+    "cyrillic": "мэр",
+    "ipa": "/mər/",
+    "gender": "n",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/173be644-6038-45d0-adf2-919c0b58264b.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/mər/",
+      "text": "măr",
+      "gender": "n",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "ro"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.821Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 42,
+  "fields": {
+    "entry": 4,
+    "language": 6,
+    "text": "Apfel",
+    "romanization": "",
+    "cyrillic": "апфель",
+    "ipa": "/ˈap.fəl/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/afd74619-1d3a-4351-bcf6-41e94a05548f.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈap.fəl/",
+      "text": "Apfel",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "de"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.827Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 43,
+  "fields": {
+    "entry": 4,
+    "language": 7,
+    "text": "appel",
+    "romanization": "",
+    "cyrillic": "апэль",
+    "ipa": "/ˈɑ.pəl/",
+    "gender": "common",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/70f48439-b195-49a7-a19a-220520daac84.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈɑ.pəl/",
+      "text": "appel",
+      "gender": "common",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "nl"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.833Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 44,
+  "fields": {
+    "entry": 4,
+    "language": 8,
+    "text": "яблоко",
+    "romanization": "yabloko",
+    "cyrillic": "",
+    "ipa": "/ˈjæbləkə/",
+    "gender": "n",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/483c7dd0-9743-49ec-9ec3-eb1aff005171.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈjæbləkə/",
+      "text": "яблоко",
+      "gender": "n",
+      "cyrillic": "",
+      "romanization": "yabloko",
+      "language_code": "ru"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.839Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 45,
+  "fields": {
+    "entry": 4,
+    "language": 9,
+    "text": "яблуко",
+    "romanization": "yabluko",
+    "cyrillic": "",
+    "ipa": "/ˈjɑblu.kɔ/",
+    "gender": "n",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/3855e878-9e00-4041-ac50-a396239893bf.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈjɑblu.kɔ/",
+      "text": "яблуко",
+      "gender": "n",
+      "cyrillic": "",
+      "romanization": "yabluko",
+      "language_code": "uk"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.844Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 46,
+  "fields": {
+    "entry": 4,
+    "language": 10,
+    "text": "јабука",
+    "romanization": "yabuka",
+    "cyrillic": "",
+    "ipa": "/ˈjabu̞ka/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/5ef0085e-a6b3-4e77-af87-670bb3d253ad.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈjabu̞ka/",
+      "text": "јабука",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "jabuka",
+      "language_code": "sr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.849Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 47,
+  "fields": {
+    "entry": 4,
+    "language": 11,
+    "text": "elma",
+    "romanization": "",
+    "cyrillic": "эльма",
+    "ipa": "/elˈma/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/0aaf9956-dda8-4b2e-9ff1-7f7daf37f6e4.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/elˈma/",
+      "text": "elma",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "tr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.855Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 48,
+  "fields": {
+    "entry": 4,
+    "language": 12,
+    "text": "алма",
+    "romanization": "alma",
+    "cyrillic": "альма",
+    "ipa": "/ɑlˈmæ/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ɑlˈmæ/",
+      "text": "алма",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "alma",
+      "language_code": "tt"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-09-03T17:07:22.860Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 49,
+  "fields": {
+    "entry": 4,
+    "language": 13,
+    "text": "사과",
+    "romanization": "sagwa",
+    "cyrillic": "сагва",
+    "ipa": "/sa̠ɡwa̠/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/f8f3fd94-a1c0-4a31-8e2c-2c6b00167769.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/sa̠ɡwa̠/",
+      "text": "사과",
+      "gender": "",
+      "cyrillic": "сагва",
+      "romanization": "sagwa",
+      "language_code": "ko"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.866Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 50,
+  "fields": {
+    "entry": 4,
+    "language": 14,
+    "text": "りんご",
+    "romanization": "ringo",
+    "cyrillic": "ринго",
+    "ipa": "/ɾiŋ.ɡo/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/16ab93e8-81ee-4323-86b5-e71228e19c30.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ɾiŋ.ɡo/",
+      "text": "りんご",
+      "gender": "",
+      "cyrillic": "ринго",
+      "romanization": "ringo",
+      "language_code": "ja"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.871Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 51,
+  "fields": {
+    "entry": 4,
+    "language": 15,
+    "text": "ვაშლი",
+    "romanization": "vashli",
+    "cyrillic": "вашли",
+    "ipa": "/vɑʃli/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/vɑʃli/",
+      "text": "ვაშლი",
+      "gender": "",
+      "cyrillic": "вашли",
+      "romanization": "vashli",
+      "language_code": "ka"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-09-03T17:07:22.877Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 52,
+  "fields": {
+    "entry": 4,
+    "language": 16,
+    "text": "سیب",
+    "romanization": "sib",
+    "cyrillic": "сиб",
+    "ipa": "/siːb/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/siːb/",
+      "text": "سیب",
+      "gender": "",
+      "cyrillic": "сиб",
+      "romanization": "sib",
+      "language_code": "fa"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-09-03T17:07:22.883Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 53,
+  "fields": {
+    "entry": 4,
+    "language": 17,
+    "text": "μήλο",
+    "romanization": "mílo",
+    "cyrillic": "мило",
+    "ipa": "/ˈmi.lo/",
+    "gender": "n",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/97bd267c-5600-4037-9da2-4bef7464d0e0.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈmi.lo/",
+      "text": "μήλο",
+      "gender": "n",
+      "cyrillic": "мило",
+      "romanization": "mílo",
+      "language_code": "el"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:07:22.890Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 54,
+  "fields": {
+    "entry": 4,
+    "language": 18,
+    "text": "pomo",
+    "romanization": "",
+    "cyrillic": "помо",
+    "ipa": "/ˈpomo/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈpomo/",
+      "text": "pomo",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "eo"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-09-03T17:07:22.895Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 55,
+  "fields": {
+    "entry": 5,
+    "language": 1,
+    "text": "desayuno",
+    "romanization": "",
+    "cyrillic": "десаюно",
+    "ipa": "/desaˈjuno/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/4bfdbe80-1650-418c-a998-023e5a51acfb.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/desaˈjuno/",
+      "text": "desayuno",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "es"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.921Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 56,
+  "fields": {
+    "entry": 5,
+    "language": 2,
+    "text": "café da manhã",
+    "romanization": "",
+    "cyrillic": "кафэ да манья",
+    "ipa": "/kaˈfɛ da mɐˈɲɐ̃/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/dc30e2d1-0485-4729-94e6-e22b85aea6f2.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/kaˈfɛ da mɐˈɲɐ̃/",
+      "text": "café da manhã",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "pt-br"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.927Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 57,
+  "fields": {
+    "entry": 5,
+    "language": 3,
+    "text": "colazione",
+    "romanization": "",
+    "cyrillic": "колацьёнэ",
+    "ipa": "/kolatˈtsjoːne/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/39f72f0d-c357-4cbd-804f-dfba4d2bd758.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/kolatˈtsjoːne/",
+      "text": "colazione",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "it"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.932Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 58,
+  "fields": {
+    "entry": 5,
+    "language": 4,
+    "text": "petit déjeuner",
+    "romanization": "",
+    "cyrillic": "пётит дэжунэ",
+    "ipa": "/pəti deʒœne/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/311d6701-c4f6-48e5-b06a-c888b1a83be7.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/pəti deʒœne/",
+      "text": "petit déjeuner",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "fr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.938Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 59,
+  "fields": {
+    "entry": 5,
+    "language": 5,
+    "text": "mic dejun",
+    "romanization": "",
+    "cyrillic": "мик дэжун",
+    "ipa": "/mik deˈʒun/",
+    "gender": "n",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/dfba8907-3e67-44fd-a31e-71e99ea09ae8.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/mik deˈʒun/",
+      "text": "mic dejun",
+      "gender": "n",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "ro"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.943Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 60,
+  "fields": {
+    "entry": 5,
+    "language": 6,
+    "text": "Frühstück",
+    "romanization": "",
+    "cyrillic": "фрюштук",
+    "ipa": "/ˈfʁyːˌʃtʏk/",
+    "gender": "n",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/8cfc4fdc-7e37-447d-bc5a-ef8cef215159.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈfʁyːˌʃtʏk/",
+      "text": "Frühstück",
+      "gender": "n",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "de"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.950Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 61,
+  "fields": {
+    "entry": 5,
+    "language": 7,
+    "text": "ontbijt",
+    "romanization": "",
+    "cyrillic": "онтбэйт",
+    "ipa": "/ɔntˈbɛit/",
+    "gender": "n",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/b13246af-05f3-48e9-8d89-1aa45e4c33e6.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ɔntˈbɛit/",
+      "text": "ontbijt",
+      "gender": "n",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "nl"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.955Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 62,
+  "fields": {
+    "entry": 5,
+    "language": 8,
+    "text": "завтрак",
+    "romanization": "zavtrak",
+    "cyrillic": "",
+    "ipa": "/ˈzaftrək/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/244f05bd-53d9-4688-afe8-14ecea1cc039.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈzaftrək/",
+      "text": "завтрак",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "zavtrak",
+      "language_code": "ru"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.960Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 63,
+  "fields": {
+    "entry": 5,
+    "language": 9,
+    "text": "сніданок",
+    "romanization": "snidanok",
+    "cyrillic": "сниданок",
+    "ipa": "/sniˈdɑnɔk/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/2ebf9a39-2fef-44ca-b96e-4fb52d82cd46.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/sniˈdɑnɔk/",
+      "text": "сніданок",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "snidanok",
+      "language_code": "uk"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.966Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 64,
+  "fields": {
+    "entry": 5,
+    "language": 10,
+    "text": "доручак",
+    "romanization": "doručak",
+    "cyrillic": "доручак",
+    "ipa": "/dɔrûtʃaːk/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/4c8d9a6a-c4ac-45e5-8d6d-62e6a116d34a.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/dɔrûtʃaːk/",
+      "text": "доручак",
+      "gender": "m",
+      "cyrillic": "доручак",
+      "romanization": "doručak",
+      "language_code": "sr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.972Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 65,
+  "fields": {
+    "entry": 5,
+    "language": 11,
+    "text": "kahvaltı",
+    "romanization": "",
+    "cyrillic": "кахвалты",
+    "ipa": "/kahvaɫˈtɯ/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/74c37d2b-7586-485c-8f7f-f480f92bc1b0.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/kahvaɫˈtɯ/",
+      "text": "kahvaltı",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "tr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.977Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 66,
+  "fields": {
+    "entry": 5,
+    "language": 12,
+    "text": "иртәнге аш",
+    "romanization": "irtänge aş",
+    "cyrillic": "иртәнге аш",
+    "ipa": "/irtænˈɡe ɑʃ/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/manual/656bff5c-9842-49ab-958f-cdd5ec28cf2d.mp3",
+    "audio_source": "manual",
+    "raw_data": {
+      "ipa": "/irtænˈɡe ɑʃ/",
+      "text": "иртәнге аш",
+      "gender": "",
+      "cyrillic": "иртәнге аш",
+      "romanization": "irtänge aş",
+      "language_code": "tt"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.983Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 67,
+  "fields": {
+    "entry": 5,
+    "language": 13,
+    "text": "아침 식사",
+    "romanization": "achim siksa",
+    "cyrillic": "ачим сикса",
+    "ipa": "/a̠t͡ɕʰim ɕʰiks͈a̠/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/86b580ee-af77-4a17-a1ff-7e773370eebc.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/a̠t͡ɕʰim ɕʰiks͈a̠/",
+      "text": "아침 식사",
+      "gender": "",
+      "cyrillic": "ачим сикса",
+      "romanization": "achim siksa",
+      "language_code": "ko"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.989Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 68,
+  "fields": {
+    "entry": 5,
+    "language": 14,
+    "text": "あさごはん",
+    "romanization": "asagohan",
+    "cyrillic": "асагохан",
+    "ipa": "/a.sa.ɡo.haɴ/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/82e9553f-8939-4abe-8675-de7ae0bdb51d.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/a.sa.ɡo.haɴ/",
+      "text": "あさごはん",
+      "gender": "",
+      "cyrillic": "асагохан",
+      "romanization": "asagohan",
+      "language_code": "ja"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:53.994Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 69,
+  "fields": {
+    "entry": 5,
+    "language": 15,
+    "text": "საუზმე",
+    "romanization": "sauzme",
+    "cyrillic": "саузме",
+    "ipa": "/sauzme/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/manual/62a5e76c-4568-42d8-8a77-dc17be7da53d.mp3",
+    "audio_source": "manual",
+    "raw_data": {
+      "ipa": "/sauzme/",
+      "text": "საუზმე",
+      "gender": "",
+      "cyrillic": "саузме",
+      "romanization": "sauzme",
+      "language_code": "ka"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:54.001Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 70,
+  "fields": {
+    "entry": 5,
+    "language": 16,
+    "text": "صبحانه",
+    "romanization": "sobhaneh",
+    "cyrillic": "собхане",
+    "ipa": "/sobˈhɒːne/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/sobˈhɒːne/",
+      "text": "صبحانه",
+      "gender": "",
+      "cyrillic": "собхане",
+      "romanization": "sobhaneh",
+      "language_code": "fa"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-09-03T17:11:54.008Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 71,
+  "fields": {
+    "entry": 5,
+    "language": 17,
+    "text": "πρωινό",
+    "romanization": "proinó",
+    "cyrillic": "проино",
+    "ipa": "/proiˈno/",
+    "gender": "n",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/88c6e854-801e-4fe2-98d1-24be13d5d0fa.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/proiˈno/",
+      "text": "πρωινό",
+      "gender": "n",
+      "cyrillic": "проино",
+      "romanization": "proinó",
+      "language_code": "el"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-09-03T17:11:54.013Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 72,
+  "fields": {
+    "entry": 5,
+    "language": 18,
+    "text": "matenmanĝo",
+    "romanization": "",
+    "cyrillic": "матенманжо",
+    "ipa": "/maˈtenmand͡ʒo/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/maˈtenmand͡ʒo/",
+      "text": "matenmanĝo",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "eo"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-09-03T17:11:54.019Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 73,
+  "fields": {
+    "entry": 6,
+    "language": 1,
+    "text": "amigo",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/aˈmiɣo/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/180300ec-c154-46ca-8f02-6becf292840a.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/aˈmiɣo/",
+      "text": "amigo",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "es"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.777Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 74,
+  "fields": {
+    "entry": 6,
+    "language": 2,
+    "text": "amigo",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/aˈmiɡu/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/eef6035e-4073-41be-82f0-6e4451b15d2e.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/aˈmiɡu/",
+      "text": "amigo",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "pt-br"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.787Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 75,
+  "fields": {
+    "entry": 6,
+    "language": 3,
+    "text": "amico",
+    "romanization": "",
+    "cyrillic": "амико",
+    "ipa": "/aˈmi.ko/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/b1716193-8f1a-4938-805b-109eb3b99bb5.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/aˈmi.ko/",
+      "text": "amico",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "it"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.793Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 76,
+  "fields": {
+    "entry": 6,
+    "language": 4,
+    "text": "ami",
+    "romanization": "",
+    "cyrillic": "ами",
+    "ipa": "/a.mi/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/29a505d2-4797-406e-95c1-9fbe24245306.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/a.mi/",
+      "text": "ami",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "fr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.799Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 77,
+  "fields": {
+    "entry": 6,
+    "language": 5,
+    "text": "prieten",
+    "romanization": "",
+    "cyrillic": "приетэн",
+    "ipa": "/ˈpri.je.ten/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/262a4be7-f5f6-48e2-96b0-308fb1f4a8da.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈpri.je.ten/",
+      "text": "prieten",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "ro"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.804Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 78,
+  "fields": {
+    "entry": 6,
+    "language": 6,
+    "text": "Freund",
+    "romanization": "",
+    "cyrillic": "фройнд",
+    "ipa": "/fʁɔʏnt/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/78f5bfec-16c8-4ede-9b65-d1a1c5a86887.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/fʁɔʏnt/",
+      "text": "Freund",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "de"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.810Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 79,
+  "fields": {
+    "entry": 6,
+    "language": 7,
+    "text": "vriend",
+    "romanization": "",
+    "cyrillic": "фринд",
+    "ipa": "/vrɪnt/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/30825a86-ef4d-4283-b323-aa1c9ec4f7e8.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/vrɪnt/",
+      "text": "vriend",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "nl"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.815Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 80,
+  "fields": {
+    "entry": 6,
+    "language": 8,
+    "text": "друг",
+    "romanization": "drug",
+    "cyrillic": "",
+    "ipa": "/druɡ/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/dd4faa1a-df6f-48e2-b2cf-dc89d3fedba8.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/druɡ/",
+      "text": "друг",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "drug",
+      "language_code": "ru"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.821Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 81,
+  "fields": {
+    "entry": 6,
+    "language": 9,
+    "text": "друг",
+    "romanization": "druh",
+    "cyrillic": "друх",
+    "ipa": "/druɦ/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/6889a7d3-61ec-4465-a790-90ca1fc8e06b.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/druɦ/",
+      "text": "друг",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "druh",
+      "language_code": "uk"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.826Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 82,
+  "fields": {
+    "entry": 6,
+    "language": 10,
+    "text": "пријатељ",
+    "romanization": "prijatelj",
+    "cyrillic": "прийэтэль",
+    "ipa": "/prijǎːteʎ/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/6094ce13-f7d7-4739-906f-575db5b05f11.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/prijǎːteʎ/",
+      "text": "пријатељ",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "prijatelj",
+      "language_code": "sr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.831Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 83,
+  "fields": {
+    "entry": 6,
+    "language": 11,
+    "text": "arkadaş",
+    "romanization": "arkadash",
+    "cyrillic": "аркадаш",
+    "ipa": "/aɾkaˈdaʃ/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/c34844cf-e43a-4321-aada-50e67836983c.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/aɾkaˈdaʃ/",
+      "text": "arkadaş",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "tr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.840Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 84,
+  "fields": {
+    "entry": 6,
+    "language": 12,
+    "text": "дус",
+    "romanization": "dus",
+    "cyrillic": "дус",
+    "ipa": "/dus/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/dus/",
+      "text": "дус",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "dus",
+      "language_code": "tt"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-10-08T17:35:41.847Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 85,
+  "fields": {
+    "entry": 6,
+    "language": 13,
+    "text": "친구",
+    "romanization": "chingu",
+    "cyrillic": "чингү",
+    "ipa": "/t͡ɕʰinɡu/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/7b82b14a-67fe-430f-8291-3cb46d4cf655.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/t͡ɕʰinɡu/",
+      "text": "친구",
+      "gender": "",
+      "cyrillic": "чингү",
+      "romanization": "chingu",
+      "language_code": "ko"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.855Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 86,
+  "fields": {
+    "entry": 6,
+    "language": 14,
+    "text": "ともだち",
+    "romanization": "tomodachi",
+    "cyrillic": "томодачи",
+    "ipa": "/tomoda̠t͡ɕi/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/69d7c233-03f5-4a83-ac88-32e739c7f148.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/tomoda̠t͡ɕi/",
+      "text": "ともだち",
+      "gender": "",
+      "cyrillic": "томодати",
+      "romanization": "tomodachi",
+      "language_code": "ja"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.861Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 87,
+  "fields": {
+    "entry": 6,
+    "language": 15,
+    "text": "მეგობარი",
+    "romanization": "megobari",
+    "cyrillic": "мэгобари",
+    "ipa": "/mɛɡɔbɑri/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/mɛɡɔbɑri/",
+      "text": "მეგობარი",
+      "gender": "",
+      "cyrillic": "мегобари",
+      "romanization": "megobari",
+      "language_code": "ka"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-10-08T17:35:41.866Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 88,
+  "fields": {
+    "entry": 6,
+    "language": 16,
+    "text": "دوست",
+    "romanization": "dust",
+    "cyrillic": "дуст",
+    "ipa": "/duːst/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/duːst/",
+      "text": "دوست",
+      "gender": "",
+      "cyrillic": "дуст",
+      "romanization": "dust",
+      "language_code": "fa"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-10-08T17:35:41.871Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 89,
+  "fields": {
+    "entry": 6,
+    "language": 17,
+    "text": "φίλος",
+    "romanization": "fílos",
+    "cyrillic": "филос",
+    "ipa": "/ˈfi.los/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/67efd8a8-820f-4748-946d-c18602e9ad15.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈfi.los/",
+      "text": "φίλος",
+      "gender": "m",
+      "cyrillic": "филос",
+      "romanization": "fílos",
+      "language_code": "el"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:35:41.876Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 90,
+  "fields": {
+    "entry": 6,
+    "language": 18,
+    "text": "amiko",
+    "romanization": "amiko",
+    "cyrillic": "амико",
+    "ipa": "/aˈmiko/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/aˈmiko/",
+      "text": "amiko",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "eo"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-10-08T17:35:41.881Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 91,
+  "fields": {
+    "entry": 7,
+    "language": 1,
+    "text": "persona",
+    "romanization": "",
+    "cyrillic": "персона",
+    "ipa": "/peɾˈsona/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/e81b208c-07bc-4a5f-8f0c-6dbac6a93cd4.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/peɾˈsona/",
+      "text": "persona",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "es"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.860Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 92,
+  "fields": {
+    "entry": 7,
+    "language": 2,
+    "text": "pessoa",
+    "romanization": "",
+    "cyrillic": "песоа",
+    "ipa": "/peˈso.a/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/8ded6966-b338-4fe4-ba92-fbe4bf726cd4.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/peˈso.a/",
+      "text": "pessoa",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "pt-br"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.866Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 93,
+  "fields": {
+    "entry": 7,
+    "language": 3,
+    "text": "persona",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/perˈso.na/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/1be18103-b384-4b26-b632-9a4b19bd2e50.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/perˈso.na/",
+      "text": "persona",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "it"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.872Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 94,
+  "fields": {
+    "entry": 7,
+    "language": 4,
+    "text": "personne",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/pɛʁ.sɔn/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/2b853f64-949a-44b7-823d-7ca5b3d78516.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/pɛʁ.sɔn/",
+      "text": "personne",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "fr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.877Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 95,
+  "fields": {
+    "entry": 7,
+    "language": 5,
+    "text": "persoană",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/perˈso.anə/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/21c064d1-f7db-469c-b770-2680341d1667.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/perˈso.anə/",
+      "text": "persoană",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "ro"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.883Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 96,
+  "fields": {
+    "entry": 7,
+    "language": 6,
+    "text": "Person",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/pɛʁˈzoːn/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/f44f9908-07da-4d88-b3f1-84a0a17ffaee.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/pɛʁˈzoːn/",
+      "text": "Person",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "de"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.889Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 97,
+  "fields": {
+    "entry": 7,
+    "language": 7,
+    "text": "persoon",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/pɛrˈsoːn/",
+    "gender": "common",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/0bc9d7dc-f5f4-42ce-bf75-0d035e04ed60.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/pɛrˈsoːn/",
+      "text": "persoon",
+      "gender": "common",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "nl"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.894Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 98,
+  "fields": {
+    "entry": 7,
+    "language": 8,
+    "text": "человек",
+    "romanization": "chelovek",
+    "cyrillic": "",
+    "ipa": "/t͡ɕɪlɐˈvʲek/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/27abced0-fabe-4abc-80b0-a58c8a795c57.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/t͡ɕɪlɐˈvʲek/",
+      "text": "человек",
+      "gender": "m",
+      "cyrillic": "",
+      "romanization": "chelovek",
+      "language_code": "ru"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.899Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 99,
+  "fields": {
+    "entry": 7,
+    "language": 9,
+    "text": "людина",
+    "romanization": "lyudyna",
+    "cyrillic": "",
+    "ipa": "/lʲuˈdɪnɑ/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/dde14e74-cb67-4792-83ee-00c0b1250d57.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/lʲuˈdɪnɑ/",
+      "text": "людина",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "lyudyna",
+      "language_code": "uk"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.904Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 100,
+  "fields": {
+    "entry": 7,
+    "language": 10,
+    "text": "особа",
+    "romanization": "osoba",
+    "cyrillic": "",
+    "ipa": "/ǒsoba/",
+    "gender": "f",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/3cbd68ac-a343-4ca6-8265-b9e010cb5ec8.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ǒsoba/",
+      "text": "особа",
+      "gender": "f",
+      "cyrillic": "",
+      "romanization": "osoba",
+      "language_code": "sr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.910Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 101,
+  "fields": {
+    "entry": 7,
+    "language": 11,
+    "text": "kişi",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/ciˈʃi/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/36cdf8a9-e155-49d4-99ea-b8cd47b20c0e.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ciˈʃi/",
+      "text": "kişi",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "tr"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.916Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 102,
+  "fields": {
+    "entry": 7,
+    "language": 12,
+    "text": "кеше",
+    "romanization": "keşe",
+    "cyrillic": "",
+    "ipa": "/kʲeˈʃe/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/kʲeˈʃe/",
+      "text": "кеше",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "keşe",
+      "language_code": "tt"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-10-08T17:54:34.922Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 103,
+  "fields": {
+    "entry": 7,
+    "language": 13,
+    "text": "사람",
+    "romanization": "saram",
+    "cyrillic": "сарам",
+    "ipa": "/sa̠ɾa̠m/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/f6f20b93-caf6-4767-8ac8-c63cd8e00fa6.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/sa̠ɾa̠m/",
+      "text": "사람",
+      "gender": "",
+      "cyrillic": "сарам",
+      "romanization": "saram",
+      "language_code": "ko"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.927Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 104,
+  "fields": {
+    "entry": 7,
+    "language": 14,
+    "text": "ひと",
+    "romanization": "hito",
+    "cyrillic": "хито",
+    "ipa": "/çito/",
+    "gender": "",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/02b24134-e700-4826-a744-e6edb7754cfe.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/çito/",
+      "text": "ひと",
+      "gender": "",
+      "cyrillic": "хито",
+      "romanization": "hito",
+      "language_code": "ja"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.932Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 105,
+  "fields": {
+    "entry": 7,
+    "language": 15,
+    "text": "ადამიანი",
+    "romanization": "adamiani",
+    "cyrillic": "адамияни",
+    "ipa": "/ɑdɑmiɑni/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ɑdɑmiɑni/",
+      "text": "ადამიანი",
+      "gender": "",
+      "cyrillic": "адамияни",
+      "romanization": "adamiani",
+      "language_code": "ka"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-10-08T17:54:34.938Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 106,
+  "fields": {
+    "entry": 7,
+    "language": 16,
+    "text": "شخص",
+    "romanization": "shakhs",
+    "cyrillic": "шахс",
+    "ipa": "/ʃæxˈs/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ʃæxˈs/",
+      "text": "شخص",
+      "gender": "",
+      "cyrillic": "шахс",
+      "romanization": "shakhs",
+      "language_code": "fa"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-10-08T17:54:34.946Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 107,
+  "fields": {
+    "entry": 7,
+    "language": 17,
+    "text": "άνθρωπος",
+    "romanization": "ánthropos",
+    "cyrillic": "антхропос",
+    "ipa": "/ˈan.θro.pos/",
+    "gender": "m",
+    "audio_url": "https://llc-audios.s3.eu-west-3.amazonaws.com/audio/71f5774f-1154-4f3b-a830-ff7421096996.mp3",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/ˈan.θro.pos/",
+      "text": "άνθρωπος",
+      "gender": "m",
+      "cyrillic": "антхропос",
+      "romanization": "ánthropos",
+      "language_code": "el"
+    },
+    "audio_status": "ready",
+    "created_at": "2025-10-08T17:54:34.952Z"
+  }
+},
+{
+  "model": "notebooks.translation",
+  "pk": 108,
+  "fields": {
+    "entry": 7,
+    "language": 18,
+    "text": "persono",
+    "romanization": "",
+    "cyrillic": "",
+    "ipa": "/perˈsono/",
+    "gender": "",
+    "audio_url": "",
+    "manual_audio_url": "",
+    "audio_source": "tts",
+    "raw_data": {
+      "ipa": "/perˈsono/",
+      "text": "persono",
+      "gender": "",
+      "cyrillic": "",
+      "romanization": "",
+      "language_code": "eo"
+    },
+    "audio_status": "pending",
+    "created_at": "2025-10-08T17:54:34.957Z"
+  }
+}
+]

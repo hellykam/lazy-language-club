@@ -1,0 +1,49 @@
+FROM node:20-alpine AS frontend_build
+WORKDIR /frontend
+COPY frontend/package*.json ./
+RUN npm ci || npm install
+COPY frontend/ ./
+# Configure Vite build base and API base for same-origin deployment
+ARG VITE_API_BASE=/api
+ARG VITE_BASE=/static/
+ENV VITE_API_BASE=${VITE_API_BASE}
+ENV VITE_BASE=${VITE_BASE}
+RUN sh -lc 'echo "VITE_API_BASE=${VITE_API_BASE}" > .env.production; echo "VITE_BASE=${VITE_BASE}" >> .env.production' || true
+RUN npm run build
+
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
+
+WORKDIR /app
+
+# System deps (psycopg2, etc.)
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends build-essential libpq-dev \
+ && rm -rf /var/lib/apt/lists/*
+
+# Install Python deps
+COPY backend/requirements.txt ./requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy project
+COPY backend/ /app/
+# Add built frontend: copy assets to a dedicated static dir and index.html to templates
+RUN mkdir -p /app/frontend_static /app/templates
+COPY --from=frontend_build /frontend/dist/ /app/frontend_static/
+RUN cp /app/frontend_static/index.html /app/templates/index.html || true
+
+# Environment for Django
+ENV DJANGO_SETTINGS_MODULE=llc_backend.prod \
+    PORT=8080
+
+# Collect static at build time so WhiteNoise can serve them on all machines
+# Provide a temporary SECRET_KEY to satisfy prod settings; runtime will override via secrets
+ENV SECRET_KEY=build-time-secret-key
+RUN python manage.py collectstatic --noinput
+# Clear the placeholder SECRET_KEY (must be provided via Fly secrets at runtime)
+ENV SECRET_KEY=
+
+# Default command
+CMD ["gunicorn", "llc_backend.wsgi:application", "--bind", "0.0.0.0:8080", "--workers", "3"]

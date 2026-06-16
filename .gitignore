@@ -1,0 +1,41 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Django media (generated)
+backend/media/
+
+# Env / secrets
+backend/.env
+backend/config/*.json
+/backend/config/
+lazy_language_club_old/config/
+/lazy_language_club_old/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Build artifacts
+*.log
+
+# Generated at Docker build / collectstatic time (never commit)
+backend/staticfiles/
+backend/frontend_static/
+backend/templates/index.html
+
+# Local convenience launch scripts
+*.command
+
+# Backups (contain sensitive data)
+backups/*.sql
+
+ignore/
