@@ -49,5 +49,8 @@ RUN python manage.py collectstatic --noinput
 # Clear the placeholder SECRET_KEY (must be provided via Fly secrets at runtime)
 ENV SECRET_KEY=
 
-# Default command
-CMD ["gunicorn", "llc_backend.wsgi:application", "--bind", "0.0.0.0:8080", "--workers", "3"]
+# Default command: run DB migrations (creates tables + seeds languages), then
+# start gunicorn. Bind to $PORT if the platform provides one (Render), else 8080.
+# Exec form invoking sh -c so $PORT is expanded at runtime (single shell, no
+# double-wrapping).
+CMD ["sh", "-c", "python manage.py migrate --noinput && gunicorn llc_backend.wsgi:application --bind 0.0.0.0:${PORT:-8080} --workers 3"]

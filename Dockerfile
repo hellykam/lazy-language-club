@@ -51,5 +51,6 @@ ENV SECRET_KEY=
 
 # Default command: run DB migrations (creates tables + seeds languages), then
 # start gunicorn. Bind to $PORT if the platform provides one (Render), else 8080.
-# Shell form so $PORT is expanded at runtime.
-CMD sh -c "python manage.py migrate --noinput && gunicorn llc_backend.wsgi:application --bind 0.0.0.0:${PORT:-8080} --workers 3"
+# Exec form invoking sh -c so $PORT is expanded at runtime (single shell, no
+# double-wrapping).
+CMD ["sh", "-c", "python manage.py migrate --noinput && gunicorn llc_backend.wsgi:application --bind 0.0.0.0:${PORT:-8080} --workers 3"]

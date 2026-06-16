@@ -21,9 +21,10 @@ services:
     region: frankfurt
     dockerfilePath: ./backend/Dockerfile
     dockerContext: .
-    # Run migrations (creates tables + seeds the 18 languages) then start gunicorn.
-    # Render injects $PORT and the service must listen on it.
-    dockerCommand: sh -c "python manage.py migrate --noinput && gunicorn llc_backend.wsgi:application --bind 0.0.0.0:$PORT --workers 3"
+    # Start command lives in the Dockerfile CMD (migrate + seed languages, then
+    # gunicorn bound to $PORT). We intentionally do NOT set dockerCommand here:
+    # Render wraps it in a shell, and an extra `sh -c "..."` here double-wraps
+    # and fails with "command not found" (exit 127).
     healthCheckPath: /api/languages/
     autoDeploy: true
     envVars:
