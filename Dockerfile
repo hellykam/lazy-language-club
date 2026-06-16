@@ -53,4 +53,4 @@ ENV SECRET_KEY=
 # start gunicorn. Bind to $PORT if the platform provides one (Render), else 8080.
 # Exec form invoking sh -c so $PORT is expanded at runtime (single shell, no
 # double-wrapping).
-CMD ["sh", "-c", "python manage.py migrate --noinput && python manage.py ensure_admin && gunicorn llc_backend.wsgi:application --bind 0.0.0.0:${PORT:-8080} --workers 3"]
+CMD ["sh", "-c", "python manage.py migrate --noinput && python manage.py ensure_admin && python manage.py seed_members && gunicorn llc_backend.wsgi:application --bind 0.0.0.0:${PORT:-8080} --workers 3"]
