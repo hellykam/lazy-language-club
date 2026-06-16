@@ -53,3 +53,13 @@ services:
       # Allow visitors to register accounts from the app UI.
       - key: ALLOW_OPEN_REGISTRATION
         value: "true"
+      # Shared login for the group. The username is fixed here; set the
+      # password in the Render dashboard (Environment tab) — it is marked
+      # sync:false so it is NOT stored in the public git repo. On each deploy
+      # the `ensure_admin` command creates/updates this superuser.
+      - key: DJANGO_ADMIN_USERNAME
+        value: club
+      - key: DJANGO_ADMIN_EMAIL
+        value: club@lazylanguageclub.local
+      - key: DJANGO_ADMIN_PASSWORD
+        sync: false
