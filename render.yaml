@@ -39,10 +39,12 @@ services:
         fromDatabase:
           name: lazy-language-club-db
           property: connectionString
+      # Wildcard so any *.onrender.com URL works (in case the preferred
+      # service name is taken and Render appends a suffix).
       - key: ALLOWED_HOSTS
-        value: lazy-language-club.onrender.com,localhost,127.0.0.1
+        value: .onrender.com,localhost,127.0.0.1
       - key: CSRF_TRUSTED_ORIGINS
-        value: https://lazy-language-club.onrender.com
+        value: https://*.onrender.com
       # Render terminates TLS and redirects http->https at the edge, so the
       # app-level redirect is disabled to avoid health-check redirect loops.
       - key: SECURE_SSL_REDIRECT
