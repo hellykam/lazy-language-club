@@ -9,6 +9,10 @@ ARG VITE_BASE=/static/
 ENV VITE_API_BASE=${VITE_API_BASE}
 ENV VITE_BASE=${VITE_BASE}
 RUN sh -lc 'echo "VITE_API_BASE=${VITE_API_BASE}" > .env.production; echo "VITE_BASE=${VITE_BASE}" >> .env.production' || true
+# The frontend imports GPT instruction markdown from backend/docs via a relative
+# path ("../../../../backend/docs/*.md?raw"), which resolves to /backend/docs in
+# this stage. Make those files available so the Vite build can resolve them.
+COPY backend/docs /backend/docs
 RUN npm run build
 
 FROM python:3.12-slim
